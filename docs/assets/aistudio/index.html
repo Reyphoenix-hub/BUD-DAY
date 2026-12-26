@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="keepsake" data-theme-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>BUD-DAY — A Journal for Remembering People</title>
+    <meta
+      name="description"
+      content="A warm, personal journal for remembering birthdays and keeping meaningful human connections."
+    />
+    <meta property="og:title" content="BUD-DAY" />
+    <meta
+      property="og:description"
+      content="A warm, personal journal for remembering birthdays and keeping meaningful human connections."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F5EFE3" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('budday_theme_v1');
+          var darkThemes = { midnight: true, archive: true };
+          var bgColors = {
+            keepsake: '#F5EFE3',
+            greenhouse: '#EDF0E4',
+            postcard: '#F5EAE5',
+            midnight: '#171E2B',
+            archive: '#17231F',
+          };
+          var valid = ['keepsake', 'greenhouse', 'postcard', 'midnight', 'archive'];
+          var theme = valid.indexOf(saved) !== -1 ? saved : 'keepsake';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.setAttribute(
+            'data-theme-mode',
+            darkThemes[theme] ? 'dark' : 'light'
+          );
+          if (darkThemes[theme]) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta && bgColors[theme]) meta.setAttribute('content', bgColors[theme]);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/BUD-DAY/assets/index-Drvl7Lig.js"></script>
+    <link rel="stylesheet" crossorigin href="/BUD-DAY/assets/index-XEbh8IYC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
