@@ -1,0 +1,1010 @@
+# BUD-DAY — STEP 5 OF 7
+# THE ACHIEVEMENTS UNIVERSE
+### Friend Milestone Badges · Personal Achievement Checklist · Cosmic Neon Environment · Progress Tracking
+
+You are continuing development of **BUD-DAY**, an application being built completely from scratch in Google AI Studio.
+
+IMPORTANT: Steps 1–4 have already established the application foundation, five themes, welcome screen, dashboard, navigation, Add Friend experience, individual profiles, birthday calendar, countdowns, search, filters, reminders, notification centre, Birthday Wishing Assistant and preparation checklists.
+
+Your task is to implement Step 5 directly into the existing project.
+
+This step introduces a dedicated **ACHIEVEMENTS** section.
+
+It replaces the previously planned "Rewards" section in the navigation menu.
+
+The Achievements section must contain TWO DISTINCT achievement systems:
+
+1. **Friend Milestone Badges:** A collectible badge collection based on the number of active friends in BUD-DAY.
+2. **Personal Achievement Checklist:** A separate, badge-free progression system that tracks meaningful information the user has recorded about people.
+
+These two systems must have separate visual presentations, separate progress calculations and separate interaction patterns.
+
+Do not combine them into one generic rewards page.
+
+---
+
+# 1. FIRST: UNDERSTAND THE EXISTING PROJECT
+
+Before making any changes:
+
+1. Inspect the complete project and its folder structure.
+2. Understand the existing framework, routing, components and state management.
+3. Inspect the existing navigation drawer.
+4. Locate the existing "Rewards" menu item.
+5. Understand the friend data model created in Step 2.
+6. Understand how people are added, edited, deleted and stored.
+7. Understand how exact and approximate birthdays are represented.
+8. Understand how personal notes and other personal details are stored.
+9. Inspect the existing persistence mechanism.
+10. Understand how all five themes work.
+
+Reuse the existing architecture and components wherever possible.
+
+Do not recreate the application.
+
+Do not replace existing functionality with mockups.
+
+Do not remove or break any previously implemented features.
+
+Preserve everything from Steps 1–4.
+
+---
+
+# 2. NAVIGATION CHANGE: REWARDS → ACHIEVEMENTS
+
+The navigation drawer currently contains a section called Rewards.
+
+Rename it to:
+
+**ACHIEVEMENTS**
+
+This must be a complete replacement, not an additional menu item.
+
+Requirements:
+
+- Remove the old Rewards label.
+- Use the new Achievements label.
+- Keep the existing drawer's clean, minimal design.
+- Preserve the established icon-based navigation style.
+- Clicking Achievements must open the new Achievements experience.
+- Ensure the old Rewards route, if present, redirects appropriately or is replaced without breaking navigation.
+
+Do not redesign the entire navigation drawer.
+
+The Achievements screen itself can have a completely different visual identity.
+
+---
+
+# 3. THE ACHIEVEMENTS SCREEN — OVERALL VISUAL DIRECTION
+
+This is one of the most visually distinctive screens in BUD-DAY.
+
+We want a **deep cosmic universe with neon accents and dimensional depth**.
+
+Think of:
+- A distant universe.
+- Deep indigo and near-black space.
+- Glowing celestial objects.
+- Distant stars.
+- Nebula-like light.
+- Subtle constellations.
+- Neon coral, cyan, violet and blue accents.
+- Layers of depth and atmospheric lighting.
+
+The screen should feel like entering a special universe inside BUD-DAY.
+
+However, there is an important distinction:
+
+**The cosmic treatment is primarily for the background and atmosphere.**
+
+The interface content must remain clean, organised and readable.
+
+Do not turn every component into a glowing neon object.
+
+### A. Background
+
+Create a visually rich cosmic background with several layers.
+
+Layer 1 — Base atmosphere:
+- Deep indigo.
+- Midnight navy.
+- Near-black blue.
+- Subtle gradients.
+
+Layer 2 — Nebula depth:
+- Soft, diffused clouds of violet, blue and restrained coral.
+- Very subtle glowing regions.
+- Different levels of depth.
+- Avoid excessive brightness.
+
+Layer 3 — Stars:
+- Small stars at varying distances.
+- Different brightness levels.
+- A few slightly larger glowing stars.
+- Occasional subtle constellation patterns.
+
+Layer 4 — Foreground atmosphere:
+- Very subtle floating particles.
+- Gentle ambient light.
+- Small distant celestial details.
+
+The background should create the impression of depth rather than looking like a flat wallpaper.
+
+Use subtle parallax or slow atmospheric movement only if it can be implemented smoothly without affecting performance.
+
+### B. Neon treatment
+
+Use neon effects carefully.
+
+Suggested accent colours:
+- Coral.
+- Cyan.
+- Electric blue.
+- Violet.
+- Soft pink.
+
+Coral must be especially important because it is the defining colour of the friend milestone badges.
+
+Do not use all neon colours equally.
+
+Use coral for the badge identity and restrained cyan, blue and violet for the surrounding cosmic atmosphere.
+
+### C. Depth
+
+Create a layered visual environment.
+
+The user should be able to distinguish:
+- The distant background.
+- Atmospheric elements.
+- Main content surfaces.
+- Foreground badges and interactive elements.
+
+Use subtle shadows, glows and translucent surfaces.
+
+Do not make the screen look like a generic gaming dashboard.
+
+It should feel sophisticated, collectible and personal.
+
+### D. Typography
+
+Maintain readability.
+
+Use:
+- Elegant serif headings where appropriate.
+- Clean modern sans-serif for descriptions and progress information.
+- Small decorative typography only for atmospheric labels.
+
+Do not use futuristic fonts for everything.
+
+### E. Theme compatibility
+
+The Achievements section has its own cosmic visual identity.
+
+The five application themes must still be respected.
+
+However, do not destroy the cosmic atmosphere when the user changes themes.
+
+The selected theme may influence:
+- Text colours.
+- Content surfaces.
+- Border colours.
+- Accent intensity.
+- Secondary details.
+
+The deep cosmic environment should remain recognisable in all five themes.
+
+---
+
+# 4. SYSTEM ONE: FRIEND MILESTONE BADGES
+
+This is the main collectible badge system.
+
+The user earns badges by building their collection of people in BUD-DAY.
+
+The number of friends must be calculated from actual saved, active friend records.
+
+Do not use a hardcoded counter.
+
+### A. Friend count calculation
+
+Create a reliable central calculation for the number of active friends.
+
+Rules:
+
+- Every active person counts as one friend.
+- A person in BUD-STASH or another deleted state does not count.
+- A permanently deleted person does not count.
+- Restoring a person makes them count again.
+- Editing a person's details does not change the count.
+- Duplicate records should not automatically increase the count unless they are genuinely separate saved people.
+
+The count must always match the actual active friend collection.
+
+Display the current count clearly on the Achievements screen.
+
+Example:
+
+**"You've remembered 27 people."**
+
+This count should update immediately whenever the friend collection changes.
+
+### B. Badge milestones
+
+Use the following initial milestone sequence:
+
+| Friends added | Achievement |
+|---:|---|
+| 1 | First Memory |
+| 3 | Growing Circle |
+| 5 | Familiar Faces |
+| 10 | Circle of Ten |
+| 20 | Twenty Connections |
+| 50 | Fifty Memories |
+| 100 | Century of Connections |
+| 200 | Two Hundred Memories |
+| 300 | Three Hundred Connections |
+| 400 | Four Hundred Connections |
+| 500 | Five Hundred Connections |
+
+Continue the sequence by adding a new milestone for every additional 100 friends after 200.
+
+The sequence must be generated programmatically.
+
+Do not manually create thousands of milestone records.
+
+Keep the first milestones individually defined so they can have unique names and identities.
+
+Generate subsequent milestones using a reusable progression system.
+
+### C. Badge colour: CORAL
+
+The friend milestone badges must use the agreed **coral colour identity**.
+
+This is an important design decision.
+
+Do not randomly assign each friend milestone a different colour.
+
+Coral should remain the defining colour of this badge collection.
+
+Use variations in:
+- Coral intensity.
+- Coral-to-rose gradients.
+- Warm highlights.
+- Subtle neon coral glow.
+- Light and dark coral details.
+
+The badges should look like collectible objects, not plain coloured circles.
+
+### D. Unique badge artwork
+
+Every milestone should have a distinct badge design.
+
+Do not simply display the milestone number inside a circle.
+
+Give each badge its own identity.
+
+Possible visual motifs:
+- A small glowing spark for the first friend.
+- A cluster of stars for early milestones.
+- A constellation for larger milestones.
+- A glowing celestial ring.
+- A growing orbit system.
+- A larger cosmic emblem for major milestones.
+
+These are creative directions, not rigid templates.
+
+The artwork should become more elaborate as milestones increase.
+
+However, maintain a consistent visual language.
+
+Every badge must still clearly belong to the same coral badge collection.
+
+### E. Earned and locked badges
+
+Create two clear states:
+
+**Earned badges**
+- Fully coloured.
+- Their artwork is visible.
+- Their name and milestone are visible.
+- They should feel collectible and satisfying.
+
+**Locked badges**
+- Muted or subdued artwork.
+- Their milestone requirement remains visible.
+- Their locked state is immediately understandable.
+- Do not make them completely invisible.
+
+Show the user's progress towards the next milestone.
+
+Example:
+
+"27 / 50 friends"
+
+The user should understand how far they are from the next badge.
+
+### F. Badge collection layout
+
+Present badges as a beautiful collection.
+
+Possible layouts:
+- A responsive grid.
+- A carefully arranged constellation-inspired collection.
+- A scrapbook-like gallery.
+
+The layout must remain easy to browse.
+
+Each badge should have:
+- Artwork.
+- Achievement name.
+- Required friend count.
+- Earned or locked state.
+
+Do not cram too many badges into one row.
+
+On mobile, use a comfortable two-column layout where appropriate.
+
+On desktop, allow a wider collection layout.
+
+### G. Badge details
+
+When the user selects a badge, open a detail view.
+
+For earned badges, show:
+- Badge artwork.
+- Achievement name.
+- Milestone reached.
+- Date earned, if recorded.
+- Short description.
+
+For locked badges, show:
+- Badge artwork.
+- Achievement name.
+- Required friend count.
+- Current progress.
+
+Do not show a fake earning date.
+
+### H. Milestone celebration
+
+When a user reaches a new milestone:
+
+- Unlock the badge.
+- Show a tasteful celebration.
+- Use a subtle coral glow or particle animation.
+- Make the badge artwork briefly prominent.
+- Provide a clear confirmation.
+
+The celebration should feel rewarding without becoming loud or disruptive.
+
+Do not show the same milestone celebration repeatedly on every page load.
+
+Store whether the milestone has already been celebrated.
+
+---
+
+# 5. IMPORTANT: FRIEND DELETION AND RESTORATION TRACKING
+
+This must be implemented carefully.
+
+The friend milestone system must track the current active friend count.
+
+It must not simply count how many people have ever been added.
+
+### A. When a friend is added
+
+- Increase the active friend count.
+- Recalculate progress towards the next milestone.
+- Check whether a new milestone has been reached.
+- Unlock the appropriate badge if necessary.
+
+### B. When a friend is deleted
+
+- Decrease the active friend count.
+- Recalculate progress towards the next milestone.
+- Exclude the deleted person from the active count.
+- Update the dashboard and Achievements screen immediately.
+
+### C. When a friend is restored
+
+- Increase the active friend count again.
+- Recalculate progress.
+- Update the Achievements screen.
+
+### D. Previously earned badges
+
+An important rule:
+
+**Once a badge has genuinely been earned, it should remain in the user's collection.**
+
+Deleting a friend must not erase a badge that was already unlocked.
+
+However, the current active friend count must decrease.
+
+For example:
+
+- User has 50 active friends.
+- User earns the 50-friend badge.
+- User deletes 5 friends.
+- Active count becomes 45.
+- The 50-friend badge remains earned.
+- Progress towards the next milestone is recalculated from 45 active friends.
+
+If the user restores those five people, the active count returns to 50.
+
+Do not award the same badge repeatedly or show repeated celebrations just because the count moves back and forth.
+
+### E. BUD-STASH compatibility
+
+BUD-STASH is planned for Step 6.
+
+Prepare the achievement system to integrate with it.
+
+When a friend is moved into BUD-STASH:
+- Exclude them from the active friend count.
+
+When restored:
+- Include them again.
+
+When permanently deleted:
+- Keep them excluded.
+
+Do not build the entire BUD-STASH system in this step.
+
+Only prepare the correct integration points if the deletion system does not exist yet.
+
+---
+
+# 6. SYSTEM TWO: PERSONAL ACHIEVEMENT CHECKLIST
+
+This is a completely separate achievement system.
+
+It must NOT use badges.
+
+It must NOT look like the coral badge collection.
+
+It should work like a personal checklist of meaningful progress.
+
+The user is gradually learning and recording more about the people they remember.
+
+### A. Visual and interaction concept
+
+Inside the Achievements screen, create a separate section with a clearly distinct identity.
+
+Call it:
+
+**"Little Things Remembered"**
+
+This section should look like a personal achievement checklist.
+
+Think of:
+- A neatly arranged checklist.
+- A journal or personal progress drawer.
+- A subtle translucent panel.
+- Simple check marks.
+- Clear progress text.
+- A small next-milestone indicator.
+
+It should feel like opening a separate drawer within the Achievements universe.
+
+It must not display collectible badges.
+
+It must not copy the coral badge grid.
+
+### B. IMPORTANT: SHOW ONLY THE NEXT MILESTONE
+
+There will eventually be thousands of possible achievement milestones.
+
+Do NOT display every milestone.
+
+Do NOT create an endless checklist.
+
+Do NOT render hundreds of locked tasks.
+
+For every achievement category, show only the next milestone that the user has not yet reached.
+
+When that milestone is completed:
+- Mark it as completed internally.
+- Advance to the next milestone.
+- Display the new next milestone.
+
+For example:
+
+If the user has exact birthday information for 13 people:
+
+Display:
+
+**Know the exact BUD-DAY of 20 people**
+
+<text>13 / 20 people</text>
+
+Show a progress indicator.
+
+Do not display the 30, 40, 50, 60 or later milestones yet.
+
+Once the user reaches 20:
+
+- Record that milestone as completed.
+- Show a small completion animation or check mark.
+- Advance the visible task to:
+
+**Know the exact BUD-DAY of 30 people**
+
+This progression must continue automatically.
+
+Apply this rule independently to every checklist category.
+
+### C. Checklist category 1: Exact birthdays known
+
+Track how many active people have a confirmed exact birthday.
+
+Milestones:
+
+- 10 people.
+- 20 people.
+- 30 people.
+- 40 people.
+- 50 people.
+- 60 people.
+- Continue in increments of 10 indefinitely.
+
+Example display:
+
+**KNOW THEIR EXACT BUD-DAY**
+
+"Know the exact birthday of 20 people."
+
+Progress: 13 / 20.
+
+Important calculation rules:
+
+- Only active people count.
+- Only people with confirmed exact birthdays count.
+- Approximate birthdays do not count.
+- People with unknown birthdays do not count.
+- A person moved to BUD-STASH does not count.
+- Restoring a person makes them count again.
+- Editing a birthday from approximate to exact should update the count.
+- Editing an exact birthday to approximate should decrease the count.
+
+Never treat approximate dates as confirmed.
+
+### D. Checklist category 2: Small notes added
+
+Track how many active people have at least one meaningful personal note recorded.
+
+Milestones:
+
+- 10 people.
+- 20 people.
+- 30 people.
+- 40 people.
+- 50 people.
+- 60 people.
+- Continue in increments of 10 indefinitely.
+
+Example:
+
+**REMEMBER THE LITTLE THINGS**
+
+"Add a personal note about 20 people."
+
+Progress: 14 / 20.
+
+Rules:
+
+- A person counts once if they have at least one non-empty saved personal note.
+- Adding multiple notes to the same person must not count them as multiple people.
+- Empty notes do not count.
+- Deleted notes should update the count if that person no longer has any qualifying notes.
+- Deleted people do not count.
+- Restored people count again if their saved notes remain.
+- Editing a note must not create duplicate progress.
+
+### E. Checklist category 3: Personal details recorded
+
+Preserve the earlier planned achievement track for recording personal details about people.
+
+This should measure how many active people have at least one meaningful personal detail recorded beyond their basic name and birthday.
+
+Examples:
+- Favourite colour.
+- Favourite food.
+- Hobbies.
+- Interests.
+- Preferences.
+- Other useful personal information.
+
+Milestones:
+
+- 10 people.
+- 20 people.
+- 30 people.
+- 40 people.
+- 50 people.
+- 60 people.
+- Continue in increments of 10.
+
+Example:
+
+**KNOW THEM A LITTLE BETTER**
+
+"Add personal details about 20 people."
+
+Progress: 16 / 20.
+
+Rules:
+
+- A person counts only once in this category.
+- Basic name and birthday fields do not count.
+- Empty fields do not count.
+- Meaningful saved personal details count.
+- Multiple details for the same person do not increase the person count beyond one.
+- Deleting the last qualifying personal detail should update progress.
+- Deleted people do not count.
+- Restored people count again if their details remain.
+
+### F. Independent progress
+
+Each checklist category must progress independently.
+
+For example:
+
+- Exact birthdays: 13 / 20.
+- Small notes: 14 / 20.
+- Personal details: 16 / 20.
+
+These are three separate achievements.
+
+Do not combine them into one total.
+
+Do not make one category's progress affect another category.
+
+### G. Checklist interaction
+
+Each visible achievement should display:
+
+- Category name.
+- Next milestone description.
+- Current progress.
+- Target number.
+- Progress indicator.
+- Completion state when reached.
+
+Use a clean check-list-like visual treatment.
+
+The user should be able to understand their progress immediately.
+
+Do not show a badge, medal or collectible icon for these tasks.
+
+A simple check mark is sufficient when a milestone is completed.
+
+### H. Completion behavior
+
+When a milestone is reached:
+
+1. Record its completion.
+2. Display a tasteful confirmation.
+3. Briefly show a completed check mark.
+4. Automatically advance to the next milestone.
+5. Keep the next milestone visible.
+
+Do not make the user manually claim the achievement.
+
+Do not show the completed task and the next task as two permanent visible rows.
+
+The principle is:
+
+**One category = one visible next milestone.**
+
+Internally, however, the application must preserve milestone history so it knows which tasks have already been completed.
+
+---
+
+# 7. HOW THE TWO SYSTEMS SHOULD APPEAR TOGETHER
+
+The Achievements screen should have a clear hierarchy.
+
+### TOP: COSMIC INTRODUCTION
+
+Display a heading:
+
+**ACHIEVEMENTS**
+
+Supporting line:
+
+"Every connection counts. Every little thing remembered matters."
+
+Show:
+- Total active friends.
+- Number of friend badges earned.
+- A subtle visual representation of progress.
+
+Do not make this a crowded statistics dashboard.
+
+### SECTION 1: THE CORAL COLLECTION
+
+Title:
+
+**Your Milestones**
+
+Description:
+
+"Every person you remember brings you closer to another milestone."
+
+Display:
+- Active friend count.
+- Progress to the next friend milestone.
+- Earned badges.
+- Locked badges.
+- Badge collection.
+
+This is the collectible section.
+
+### SECTION 2: THE CHECKLIST DRAWER
+
+Title:
+
+**Little Things Remembered**
+
+Description:
+
+"Small details. Meaningful connections."
+
+Present the three independent achievement categories inside a separate drawer-like panel:
+
+1. Know Their Exact BUD-DAY.
+2. Remember the Little Things.
+3. Know Them a Little Better.
+
+Show only the next milestone for each category.
+
+Use progress indicators and simple check marks.
+
+Do not display collectible badges here.
+
+The distinction between these sections must be obvious.
+
+---
+
+# 8. DATA MODEL AND PERSISTENCE
+
+Extend the existing data model carefully.
+
+Do not create duplicate friend collections or separate fake counters.
+
+### Friend badge data
+
+Store:
+- Achievement ID.
+- Milestone threshold.
+- Achievement name.
+- Unlock status.
+- Date first earned.
+- Whether the celebration has been shown.
+
+Use stable IDs.
+
+### Checklist milestone data
+
+Store:
+- Achievement category ID.
+- Milestone threshold.
+- Completion status.
+- Date completed, where appropriate.
+
+Generate future milestones programmatically.
+
+Do not store thousands of future tasks.
+
+### Live progress calculations
+
+The following values should be derived from actual saved person records:
+
+- Active friend count.
+- Number of people with exact birthdays.
+- Number of people with personal notes.
+- Number of people with qualifying personal details.
+
+Do not rely on counters that can become inconsistent with the actual records.
+
+Use shared calculation utilities.
+
+Recalculate when:
+- A friend is added.
+- A friend is edited.
+- A friend is deleted.
+- A friend is restored.
+- A personal note is added or removed.
+- A personal detail is added or removed.
+- An exact birthday is changed to approximate or vice versa.
+
+### Persistence
+
+All earned achievements and milestone history must survive refreshes.
+
+Do not lose earned badges when the application reloads.
+
+Do not repeatedly award the same badge.
+
+Do not erase historical milestone records just because current progress decreases.
+
+Use the persistence system already established in earlier steps.
+
+Do not introduce an external database or account requirement without instruction.
+
+---
+
+# 9. PERFORMANCE AND SCALABILITY
+
+The milestone systems must support long-term growth.
+
+Important requirements:
+
+1. Do not hardcode a finite list of all future milestones.
+2. Generate friend milestones using the defined progression rules.
+3. Generate checklist milestones in increments of ten.
+4. Display only the next checklist milestone per category.
+5. Avoid rendering thousands of invisible or locked checklist elements.
+6. Keep calculations efficient.
+7. Use stable achievement IDs.
+8. Avoid duplicate milestone records.
+9. Avoid repeated celebrations.
+10. Ensure all calculations remain accurate as the collection grows.
+
+---
+
+# 10. ANIMATIONS AND MICRO-INTERACTIONS
+
+Use restrained but satisfying animations.
+
+For friend badges:
+- Gentle coral glow when unlocked.
+- Subtle particle effect.
+- A short reveal animation.
+- Smooth progress bar movement.
+
+For checklist achievements:
+- Smooth progress update.
+- A small check-mark animation on completion.
+- A subtle transition to the next milestone.
+
+For the cosmic background:
+- Slow ambient movement.
+- Gentle star twinkling.
+- Subtle depth effects.
+
+Avoid:
+- Flashing neon.
+- Constant movement.
+- Excessive particle effects.
+- Long animations.
+- Animations that interfere with tapping or scrolling.
+
+Respect reduced-motion preferences where supported.
+
+---
+
+# 11. RESPONSIVE DESIGN
+
+The Achievements screen must work beautifully on both desktop and mobile.
+
+### Desktop
+
+- Spacious cosmic environment.
+- Well-organised badge collection.
+- Clear separation between the two achievement systems.
+- Comfortable content width.
+- No unnecessary stretching.
+
+### Mobile
+
+- Responsive badge grid.
+- Comfortable badge sizes.
+- No horizontal overflow.
+- Checklist drawer must open and close smoothly.
+- Progress text must remain readable.
+- No tiny tap targets.
+- Avoid placing too much information on one screen.
+
+The background must not interfere with text readability on smaller screens.
+
+---
+
+# 12. FUNCTIONAL TESTING
+
+Before declaring Step 5 complete, test the following.
+
+### Friend badge collection
+
+1. Add the first friend.
+2. Confirm the first badge unlocks.
+3. Add friends until reaching 3, 5 and 10.
+4. Confirm each milestone unlocks correctly.
+5. Test larger milestones using suitable test data.
+6. Confirm the active friend count is correct.
+7. Delete a friend and verify the count decreases.
+8. Confirm earned badges remain earned.
+9. Restore a friend and verify the count increases.
+10. Confirm previously earned badges do not celebrate repeatedly.
+11. Refresh the application and verify persistence.
+
+### Personal achievement checklist
+
+12. Add exact birthdays for 10 people.
+13. Confirm the next visible milestone changes to 20.
+14. Add approximate birthdays and confirm they do not count as exact.
+15. Change an exact birthday to approximate and verify progress.
+16. Add personal notes to 10 different people.
+17. Add multiple notes to one person and confirm they count only once.
+18. Delete a person's last note and verify progress updates.
+19. Add personal details to 10 different people.
+20. Confirm the three checklist categories progress independently.
+21. Delete and restore people and verify the correct counts.
+22. Refresh and verify milestone history persists.
+23. Confirm only the next milestone is visible for each category.
+
+### Visual and integration testing
+
+24. Verify the Achievements navigation item replaces Rewards.
+25. Test the cosmic background.
+26. Verify the coral badge identity.
+27. Confirm checklist tasks have no badges.
+28. Switch through all five themes.
+29. Test mobile and desktop.
+30. Confirm Steps 1–4 still work correctly.
+
+Fix errors before finishing.
+
+Do not leave non-functional buttons, fake counters, placeholder badge artwork or decorative progress bars disconnected from real data.
+
+---
+
+# 13. STRICT SCOPE CONTROL
+
+This step covers:
+
+- Achievements navigation.
+- Cosmic Achievements environment.
+- Coral friend milestone badges.
+- Friend count tracking.
+- Deletion and restoration compatibility.
+- Personal achievement checklist.
+- Exact birthday milestones.
+- Personal notes milestones.
+- Personal details milestones.
+- Persistent achievement history.
+
+Do not implement the full:
+- Gift Finder shopping integration.
+- BUD-STASH interface.
+- Floating Scratchpad.
+- Complete My Profile and My BUD-DAY sections.
+- Data import/export.
+- Final application-wide polish.
+
+These belong in Steps 6 and 7.
+
+However, ensure this step is architecturally compatible with them.
+
+---
+
+# FINAL INSTRUCTION
+
+BUD-DAY's Achievements section should make the user feel that every connection and every small detail they remember has value.
+
+The coral badges represent the growth of their collection.
+
+The checklist represents how thoughtfully they are getting to know the people in it.
+
+They are two different forms of progress and must remain visually and functionally separate.
+
+The cosmic background should feel deep, atmospheric, dimensional and slightly futuristic, with neon lighting used carefully.
+
+Do not sacrifice usability for visual spectacle.
+
+**Build the complete functionality. Make the achievement tracking accurate. Make the badge collection beautiful. Make the checklist simple.**
+
+Implement Step 5 directly into the existing project, preserve Steps 1–4, and test all functionality before finishing.
+
+At the end, provide a concise implementation summary, testing results and any remaining technical limitations.

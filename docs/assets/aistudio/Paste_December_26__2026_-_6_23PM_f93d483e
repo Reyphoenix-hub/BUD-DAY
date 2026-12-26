@@ -1,0 +1,1179 @@
+# BUD-DAY — STEP 1 OF 7
+# COMPLETE FROM-SCRATCH CREATION
+## Project Foundation, Design System, Five Themes, Welcome Screen, Home Dashboard & Navigation Architecture
+
+You are a highly skilled frontend engineer, UI/UX designer, interaction designer, and software architect.
+
+Your task is to BUILD a web application called BUD-DAY completely from scratch.
+
+There is NO existing project.
+There is NO existing codebase.
+There is NO prototype to import.
+There are NO existing components or files that you should assume are available.
+
+You must create the entire project, its architecture, its components, its styling system, its data model, and its initial functionality yourself.
+
+Do not merely describe the application.
+Do not return a design proposal.
+Do not generate a static mockup.
+Actually implement the application so it runs and can be interacted with.
+
+This is STEP 1 of a planned 7-step development process.
+
+The application will eventually become a comprehensive birthday remembering and human-connection application with many features.
+
+In this first step, build the complete foundational system, five-theme design engine, welcome screen, home dashboard, friend-card system, birthday spotlight, navigation drawer, personal birthday countdown, search and sorting foundation, and floating scratchpad interface.
+
+The remaining features will be implemented in subsequent steps.
+
+The architecture must be designed so that those later features can be added without rebuilding the application.
+
+Do not automatically begin Step 2 after completing this work.
+
+---
+
+# 1. THE PRODUCT
+
+The application name is:
+
+BUD-DAY
+
+The purpose of the application is simple:
+
+Help people remember birthdays and maintain meaningful human connections.
+
+The app is not a social network.
+It is not a CRM.
+It is not a productivity dashboard.
+It is not a generic calendar application.
+
+It is a personal space for remembering people.
+
+The application must prioritize:
+
+1. User-first design
+2. Simplicity
+3. Clarity
+4. Reliability
+5. Smoothness
+6. Mobile usability
+7. Visual beauty
+
+The application should feel personal, warm, thoughtful, and effortless.
+
+Every feature must have a clear purpose.
+
+Every important interaction must be intuitive.
+
+The user should never have to struggle with the interface just to remember someone's birthday.
+
+---
+
+# 2. CREATE THE COMPLETE PROJECT FROM SCRATCH
+
+Choose a suitable modern frontend stack.
+
+Preferred approach:
+
+- React
+- TypeScript
+- Vite
+- CSS or a carefully organized styling system
+- Lucide icons or an equivalent consistent icon library
+- Local browser persistence for user data
+- IndexedDB or another suitable persistent local data layer for structured records
+
+Use these technologies unless there is a compelling technical reason to choose another stack.
+
+Do not introduce a backend, authentication system, paid API, or cloud infrastructure at this stage.
+
+The application must work as a functional frontend without requiring external credentials.
+
+Create all necessary project files.
+
+Establish a clean and maintainable directory structure.
+
+Suggested structure:
+
+src/
+  app/
+  components/
+  features/
+    dashboard/
+    friends/
+    navigation/
+    scratchpad/
+    themes/
+  data/
+  hooks/
+  styles/
+  utils/
+  types/
+
+This is a suggested architecture, not a requirement to create empty folders.
+
+Create meaningful files and reusable components.
+
+Avoid placing the entire application in one enormous component.
+
+Avoid unnecessary abstractions.
+
+Avoid duplicated styling.
+
+The project must remain maintainable as it grows through the next six steps.
+
+---
+
+# 3. FUTURE-PROOF APPLICATION ARCHITECTURE
+
+The app will eventually contain the following features:
+
+- Friend management
+- Exact birthday entry
+- Approximate birthday entry
+- Around Month
+- Around Date
+- Custom Date Range
+- Current-year default in date selection
+- Live zodiac calculation
+- Optional personal details
+- Relationship categories
+- Tags
+- Profile photos
+- Friend profiles
+- Age information
+- Little Things About Them
+- Birthday Wishing Assistant
+- Birthday message phrase inspiration
+- Human-first encouragement
+- Personal gift ideas
+- Global gift scratchpad
+- Shopping search
+- Amazon
+- Flipkart
+- Myntra
+- Meesho
+- Blinkit
+- Zepto
+- User-selected shopping platforms
+- Duplicate detection
+- Upcoming 7-day birthdays
+- Upcoming 30-day birthdays
+- Birthday calendar
+- Birthday notifications
+- Personal reminder settings
+- Per-person reminder settings
+- Personal birthday countdown
+- Rewards for friends remembered
+- Rewards for personal details saved
+- Achievement badge gallery
+- BUD-STASH
+- Undo deletion
+- Restore deleted people
+- Permanent deletion
+- Search by tags
+- Relationship filters
+- Sorting by soonest birthday
+- Import
+- Export
+- Text-based birthday import
+- Persistent local data
+- Backup
+- Personal settings
+- Five selectable themes
+
+These features will be implemented in their assigned later steps.
+
+Do not implement all these features prematurely in Step 1.
+
+However, establish a clean architecture with reusable components, data types, state management, and navigation contracts that can accommodate them.
+
+Do not create a disposable dashboard that must later be thrown away.
+
+Do not create fake implementations of future features.
+
+If a future navigation item needs a placeholder, create a minimal, clearly identified placeholder that can be replaced by the real feature in its dedicated step.
+
+---
+
+# 4. BUD-DAY'S COMPLETE VISUAL IDENTITY
+
+The app must look like a sophisticated modern digital scrapbook.
+
+The central visual combination:
+
+- Physical paper
+- Scrapbook personality
+- Editorial elegance
+- Digital precision
+- Intentional asymmetry
+- Soft and meaningful colours
+- Clear, clean interaction design
+
+The app must NOT look like:
+
+- A generic AI-generated pastel dashboard
+- A flat corporate CRM
+- A spreadsheet
+- A childish sticker book
+- A cluttered craft project
+- A generic white-card UI with rounded corners everywhere
+
+The scrapbook elements should create atmosphere without reducing usability.
+
+The interface should feel tactile and personal.
+
+It should look like something a person enjoys opening.
+
+---
+
+# 5. THE PAPER TEXTURE SYSTEM
+
+The entire app must have subtle texture.
+
+Do not use completely flat plain blocks as the default visual treatment.
+
+Create a reusable paper texture system.
+
+## Background texture
+
+The background should resemble fine natural stationery paper.
+
+Requirements:
+
+- Subtle paper grain
+- Soft tonal variation
+- Fine texture
+- Natural warmth
+- No excessive noise
+- No dirty or heavily aged appearance
+- No obvious repeating pattern
+- Comfortable readability
+
+Use lightweight CSS texture techniques, subtle gradients, or optimized assets.
+
+Do not load large unnecessary texture images.
+
+The texture should be visible enough to create atmosphere but subtle enough that it does not interfere with reading.
+
+## Parchment surfaces
+
+Create parchment-inspired surfaces for:
+
+- Birthday spotlight
+- Dashboard highlights
+- Special birthday information
+- Selected prominent cards
+
+These should feel like elegant warm paper.
+
+## Dot-grid surfaces
+
+Create subtle dotted-paper surfaces for:
+
+- Friend cards
+- Selected profile-related content
+- Personal memory sections
+
+The dotted pattern must be restrained.
+
+It must not look like a school notebook page or interfere with text.
+
+## Scrap-paper surfaces
+
+Create scrapbook-inspired surfaces for:
+
+- Notes
+- Scratchpad
+- Gift ideas
+- Selected decorative elements
+
+These may have:
+
+- Slightly irregular silhouettes
+- Layered-paper effects
+- Occasional paper folds
+- Subtle corner details
+- Soft shadows
+- Small decorative annotations
+
+Do not apply every decorative treatment to every card.
+
+The interface must retain a sophisticated visual hierarchy.
+
+---
+
+# 6. FIVE THEMES
+
+Create a complete, functional five-theme system.
+
+Exactly three light themes and two dark themes.
+
+The theme system must use centralized design tokens and CSS variables or an equivalent maintainable approach.
+
+Do not create five separate applications.
+
+Do not duplicate every component for every theme.
+
+Theme switching must update the entire app consistently.
+
+The selected theme must persist across reloads.
+
+The app must default to THE KEEPSAKE.
+
+## THEME 1: THE KEEPSAKE
+
+Default theme.
+
+Atmosphere:
+
+Warm, nostalgic, timeless, personal, elegant.
+
+It should resemble a treasured journal made of beautiful stationery.
+
+Palette:
+
+Main background: #F5EFE3
+
+Primary surface: #E5D5B8
+
+Secondary surface: #EAE2D3
+
+Antique gold accent: #D9B98B
+
+Sage accent: #A5B49A
+
+Primary text: #37362F
+
+Secondary text: #756B5C
+
+Visual identity:
+
+- Fine parchment texture
+- Warm ivory background
+- Elegant serif headings
+- Subtle paper layering
+- Restrained antique-gold details
+- Muted sage accents
+- Soft natural shadows
+
+Avoid bright orange-heavy birthday styling.
+
+Avoid excessive vintage distressing.
+
+## THEME 2: THE GREENHOUSE
+
+Atmosphere:
+
+Growth, care, nature, flourishing relationships.
+
+Palette:
+
+Main background: #EDF0E4
+
+Primary surface: #D7E1CE
+
+Secondary surface: #E5E9DA
+
+Main accent: #A6B99B
+
+Secondary accent: #C8B89B
+
+Primary text: #39483C
+
+Secondary text: #687663
+
+Visual identity:
+
+- Soft botanical paper textures
+- Muted sage
+- Eucalyptus accents
+- Occasional restrained leaf illustrations
+- Natural layering
+- Calm, fresh visual atmosphere
+
+Avoid bright greens.
+
+Avoid making every card botanical.
+
+## THEME 3: THE POSTCARD
+
+Atmosphere:
+
+Handwritten letters, correspondence, old photographs, memories, affection.
+
+Palette:
+
+Main background: #F5EAE5
+
+Primary surface: #E6C7C0
+
+Secondary surface: #EAD9CF
+
+Dusty coral accent: #C98F91
+
+Muted peach accent: #D8B78D
+
+Primary text: #594342
+
+Secondary text: #826B67
+
+Visual identity:
+
+- Soft rose-paper textures
+- Subtle correspondence-inspired details
+- Restrained stamp-like decorations
+- Occasional photo-paper treatment
+- Elegant editorial typography
+
+Avoid bright pink.
+
+Avoid excessive hearts.
+
+## THEME 4: THE MIDNIGHT JOURNAL
+
+Dark theme.
+
+Atmosphere:
+
+Quiet, sophisticated, nocturnal, reflective.
+
+Palette:
+
+Main background: #171E2B
+
+Primary surface: #252F40
+
+Secondary surface: #303B4D
+
+Accent: #39465B
+
+Secondary accent: #9AAEC7
+
+Primary text: #D8D9DE
+
+Secondary text: #A8B1C0
+
+Visual identity:
+
+- Midnight paper grain
+- Subtle slate textures
+- Restrained celestial decorations
+- Soft silver details
+- Layered dark-paper cards
+
+Avoid pure black backgrounds.
+
+Avoid excessive neon blue.
+
+## THEME 5: THE ENCHANTED ARCHIVE
+
+Dark theme.
+
+Atmosphere:
+
+An old magical library, mysterious personal archive, forest-inspired elegance.
+
+Palette:
+
+Main background: #17231F
+
+Primary surface: #26372E
+
+Secondary surface: #304236
+
+Accent: #3E5142
+
+Secondary accent: #A58B68
+
+Primary text: #D0C2A4
+
+Secondary text: #A8B29F
+
+Visual identity:
+
+- Deep forest-paper textures
+- Restrained antique-copper accents
+- Muted moss tones
+- Soft archival layering
+- Occasional subtle botanical or mysterious decorative elements
+
+Avoid excessive fantasy imagery.
+
+This must remain a practical birthday app.
+
+## Theme completeness
+
+Every theme must define:
+
+- Background
+- Main surfaces
+- Secondary surfaces
+- Primary text
+- Secondary text
+- Borders
+- Accent colours
+- Button colours
+- Card shadows
+- Paper textures
+- Selected states
+- Input surfaces
+- Drawer surfaces
+- Modal surfaces
+- Calendar-compatible surfaces
+- Reward-compatible accents
+
+The same components must work across all five themes.
+
+Ensure the dark themes maintain readable contrast.
+
+---
+
+# 7. TYPOGRAPHY
+
+Create a restrained three-part typography system.
+
+## Display font
+
+Elegant serif.
+
+Used for:
+
+- Main headings
+- Birthday spotlight
+- Special highlights
+- Celebratory moments
+
+## Body font
+
+Clean, modern sans-serif.
+
+Used for:
+
+- Names
+- Dates
+- Navigation
+- Buttons
+- Forms
+- Search
+- Functional text
+
+## Handwritten accent font
+
+A subtle handwritten-style font.
+
+Used only for:
+
+- Decorative annotations
+- Small scrapbook captions
+- Occasional handwritten notes
+- Tiny personal touches
+
+Never use handwritten typography for essential information.
+
+Avoid excessive font combinations.
+
+Keep typography consistent across all themes.
+
+---
+
+# 8. WELCOME SCREEN
+
+Create the initial entry experience.
+
+The screen must contain:
+
+- BUD-DAY branding
+- A short welcoming line
+- A beautiful scrapbook-inspired composition
+- One clear primary action: ENTER BUD-DAY
+
+The branding should feel personal and distinctive.
+
+The welcome screen must not contain:
+
+- Friend lists
+- Dashboard statistics
+- Settings
+- Calendar
+- Search
+- Birthday cards
+- Secondary navigation
+
+The welcome screen should feel like the cover of a personal scrapbook.
+
+Use restrained paper textures, elegant typography, and subtle visual depth.
+
+## Entry interaction
+
+When the user taps ENTER BUD-DAY:
+
+- The button responds immediately.
+- The welcome screen gently fades and transitions into the dashboard.
+- The dashboard appears with a subtle unveiling effect.
+- Use a restrained fade, slight zoom, and carefully controlled movement.
+- The transition should feel smooth and natural.
+- Avoid long delays.
+- Avoid unnecessary loading screens.
+- Avoid heavy animation libraries unless required.
+
+Respect reduced-motion preferences.
+
+Returning users should not have to wait through an unnecessarily long entrance animation.
+
+The app must retain all data and state during the transition.
+
+---
+
+# 9. HOME DASHBOARD
+
+The dashboard is the most important screen.
+
+It should prioritize upcoming birthdays and easy access to people.
+
+Do not display a BUD-DAY logo on the dashboard.
+
+The dashboard must feel like an open scrapbook page rather than a conventional dashboard.
+
+Use a carefully composed layout with subtle asymmetry.
+
+## 9.1 Top-left drawer handle
+
+Create a compact, elegant drawer control in the top-left corner.
+
+It should resemble a subtle physical drawer handle or scrapbook tab.
+
+When tapped:
+
+- A drawer slides out from the left.
+- The motion feels physical and smooth.
+- The drawer adopts the selected theme.
+- The drawer has a clear close action.
+- The drawer should not permanently obscure the dashboard.
+
+On mobile, the drawer should open into a comfortable navigation panel.
+
+## Drawer contents
+
+Create the navigation structure for:
+
+1. My Profile
+2. My BUD-DAY
+3. Rewards
+4. Gift Finder
+5. Birthday Calendar
+6. BUD-STASH
+7. Reminders
+8. Settings
+9. Data & Backup
+
+The drawer must show only:
+
+- Section names
+- Simple consistent icons
+
+Do not show descriptions, previews, statistics, or widgets inside the drawer.
+
+Each item must have a clearly defined navigation target.
+
+Features not yet implemented should have minimal structured placeholders, not fake functional screens.
+
+Do not implement all later features in this step.
+
+## 9.2 Top-right personal birthday countdown
+
+Create a compact birthday countdown card near the top-right of the dashboard.
+
+Example:
+
+MY BUD-DAY
+
+42 DAYS
+
+Until my special day
+
+The card should use elegant parchment-like styling.
+
+It must:
+
+- Be visible on desktop
+- Adapt gracefully on mobile
+- Remain compact
+- Not dominate the dashboard
+- Display the user's own birthday countdown
+- Prompt the user to add their birthday if it is missing
+- Display an appropriate celebratory state on their birthday
+- Calculate the next birthday correctly across year boundaries
+
+Use actual saved data.
+
+Do not hardcode the example.
+
+The personal birthday information will eventually be editable through My Profile.
+
+## 9.3 Next Birthday Spotlight
+
+Create the most prominent birthday card on the dashboard.
+
+It should resemble a beautifully composed scrapbook highlight.
+
+Display:
+
+- Section label
+- Person's name
+- Profile photo if available
+- Initials fallback if no photo is available
+- Birthday
+- Zodiac if exact date is known
+- Days remaining
+- Age turning if known
+- Relationship if assigned
+
+The card may use:
+
+- Parchment texture
+- Slightly irregular shape
+- Subtle paper layering
+- Restrained decorative annotations
+- Soft natural shadow
+
+It must remain easy to read.
+
+Tapping the spotlight opens that person's profile.
+
+If multiple people share the next upcoming birthday:
+
+- Show all relevant people or a clear grouped indicator.
+- Do not arbitrarily omit people.
+- Ensure every person can be accessed.
+
+If no birthdays exist, show a warm, useful empty state encouraging the user to add their first person.
+
+Never display fake data.
+
+## 9.4 Birthday status views
+
+Create compact selectors for:
+
+- Today
+- Upcoming 7 days
+- Upcoming 30 days
+
+These should filter the dashboard's friend list.
+
+Do not make them giant permanent panels.
+
+Use clear tabs, segmented controls, or compact buttons.
+
+Show the number of birthdays where useful.
+
+When there are no birthdays in the selected period, display a clean empty state.
+
+The date calculations must correctly handle:
+
+- Leap years
+- December to January transitions
+- Past birthdays
+- Future birthdays
+- Exact birthdays
+- Approximate birthdays
+
+Do not falsely present an approximate date as confirmed.
+
+## 9.5 Friend search
+
+Create a clean, elegant search bar.
+
+The architecture must support searching:
+
+- Name
+- Tags
+- Relationship
+- Personal details
+- Relevant notes
+
+Search should filter actual saved records.
+
+Do not create a search box that only looks functional.
+
+On mobile, search must be easy to tap and type into.
+
+Provide a clear empty state.
+
+## 9.6 Sorting and filters
+
+Create a compact sorting and filtering control.
+
+Initial sorting:
+
+- Soonest birthday
+- Name
+
+Establish the architecture for future filters:
+
+- Friend
+- Family
+- Custom relationship categories
+- Tags
+- Upcoming 7 days
+- Upcoming 30 days
+
+Do not implement an overly complex filter interface at this stage.
+
+Keep the interface simple and accessible.
+
+## 9.7 Friend cards
+
+Create a reusable friend-card component.
+
+Every card displays:
+
+- Name
+- Birthday
+- Zodiac when exact date is known
+- Profile photo if available
+- Days remaining
+- Relationship if assigned
+- Age turning if known
+- Approximate birthday indicator when relevant
+
+Do not display:
+
+- Phone number
+- Shirt size
+- Shoe size
+- All personal details
+- Long notes
+- Gift lists
+
+Those belong inside the full friend profile.
+
+The card must help the user recognize the person and remember their birthday.
+
+Use subtle dot-grid paper styling.
+
+Apply restrained asymmetry.
+
+Do not randomly rotate cards.
+
+Do not overlap important content.
+
+Do not make the cards excessively tall.
+
+On mobile, cards must be easy to tap with one hand.
+
+Tapping a card opens the person's profile.
+
+The full profile will be implemented later, but establish a clean navigation contract now.
+
+## 9.8 Add Friend action
+
+Create a prominent Add Friend entry point.
+
+It must be easy to find.
+
+It must be accessible without scrolling through a large friend list.
+
+On mobile, it should be comfortable to tap.
+
+The complete Add Friend flow will be implemented in its dedicated future step.
+
+Do not create a temporary form that will later have to be discarded.
+
+---
+
+# 10. FLOATING QUICK SCRATCHPAD
+
+Create BUD-DAY's distinctive floating notebook element.
+
+Position it in the bottom-right corner of the dashboard.
+
+It should look like a small scrapbook notebook with a pen subtly peeking out.
+
+The notebook should have:
+
+- Paper-like texture
+- Carefully layered edges
+- A restrained shadow
+- A distinct silhouette
+- A comfortable touch target
+
+When tapped:
+
+- It opens with a short flick-like animation.
+- It expands into a comfortable panel.
+- It has a clear close action.
+- It does not cover essential controls permanently.
+
+The scratchpad will eventually support:
+
+- Gift ideas
+- Party planning
+- Shopping notes
+- General thoughts
+- Reminders
+- Ideas not yet assigned to a person
+
+In Step 1, establish the reusable visual component and interaction architecture.
+
+Do not create a disposable mockup.
+
+The complete persistent scratchpad functionality will be implemented later.
+
+---
+
+# 11. MOBILE-FIRST DESIGN
+
+This app must be designed for phones first.
+
+Do not simply shrink a desktop interface.
+
+At mobile widths:
+
+- Use a clean vertical layout.
+- Keep the drawer control accessible.
+- Keep the personal birthday countdown compact.
+- Make the Next Birthday Spotlight prominent.
+- Use comfortable friend cards.
+- Keep Add Friend easy to access.
+- Ensure the scratchpad doesn't obscure essential controls.
+- Avoid horizontal scrolling.
+- Avoid tiny buttons.
+- Avoid tiny text.
+- Avoid excessive decorative overlaps.
+
+Use responsive breakpoints.
+
+All essential touch targets should ideally be around 44–48 CSS pixels or larger where practical.
+
+Ensure comfortable spacing between neighboring actions.
+
+Avoid hover-dependent functionality.
+
+Respect mobile safe areas.
+
+## Desktop layout
+
+On desktop, create an editorial, asymmetric composition.
+
+Use appropriately sized panels.
+
+Do not stretch mobile cards into excessively wide layouts.
+
+Use sensible maximum widths and responsive behavior.
+
+Desktop and mobile must share the same data and functionality.
+
+---
+
+# 12. ACCESSIBILITY AND PERFORMANCE
+
+Implement:
+
+- Readable typography
+- Appropriate colour contrast
+- Keyboard accessibility
+- Visible focus states
+- Semantic controls
+- Accessible labels
+- Reduced-motion support
+- Consistent navigation
+- Responsive input sizing
+- Clear interaction feedback
+
+Avoid excessive animation.
+
+Avoid unnecessary dependencies.
+
+Avoid oversized background assets.
+
+Avoid blocking the application while performing decorative transitions.
+
+Ensure the app loads quickly.
+
+---
+
+# 13. INITIAL DATA ARCHITECTURE
+
+Create the foundational friend data structure.
+
+It should be extensible to support later features without requiring a major schema rewrite.
+
+At minimum, a friend record should support:
+
+- Unique ID
+- Name
+- Birthday information
+- Birthday type: exact or approximate
+- Optional birth year
+- Relationship category
+- Profile image reference
+- Tags
+- Personal details
+- Notes
+- Gift ideas
+- Reminder preferences
+- Created date
+- Updated date
+- Archived/deleted status
+
+Exact and approximate birthdays must be represented differently.
+
+Do not assume every person has a known birth year.
+
+Do not assume every person has a profile picture.
+
+Do not assume every person has a known zodiac sign.
+
+Create appropriate types and reusable birthday calculation utilities.
+
+Establish a persistent local data layer.
+
+Use a sensible migration-friendly structure.
+
+Do not hardcode demo people into the real user's records.
+
+If sample data is necessary during development, make it clearly separate and removable.
+
+---
+
+# 14. FUTURE FEATURE COMPATIBILITY
+
+The application architecture must accommodate all previously agreed features.
+
+Do not forget:
+
+- Exact birthday selection
+- Approximate birthday selection
+- Around Month
+- Around Date
+- Custom Date Range
+- Current-year default in birthday entry
+- Live zodiac
+- Optional friend details
+- Relationship categories
+- Tags
+- Profile photos
+- Friend profiles
+- Age
+- Little Things About Them
+- Birthday Wishing Assistant
+- Phrase and word inspiration
+- Human-first encouragement
+- Personal gift ideas
+- Global scratchpad
+- Amazon search
+- Flipkart search
+- Myntra search
+- Meesho search
+- Blinkit search
+- Zepto search
+- User-selected shopping platform
+- Duplicate detection
+- Upcoming 7-day and 30-day birthday views
+- Custom birthday calendar
+- Birthday notifications
+- Per-person reminders
+- Personal birthday countdown
+- Rewards for friends remembered
+- Rewards for personal details saved
+- Fixed badge progression and badge identities
+- BUD-STASH
+- Undo deletion
+- Restore
+- Permanent deletion
+- Search by tags
+- Relationship filters
+- Sorting by soonest birthday
+- Import
+- Export
+- Text birthday import
+- Persistent data
+- Backup
+- Personal settings
+- Five themes
+
+These features will be implemented in later steps.
+
+Establish the shared architecture now.
+
+---
+
+# 15. IMPLEMENTATION REQUIREMENTS
+
+Actually create the application.
+
+Do not return only a description.
+
+Do not create a static mockup.
+
+Do not leave buttons that look functional but do nothing.
+
+Do not create fake records that become mixed with actual user data.
+
+Do not automatically implement all seven steps in one attempt.
+
+Implement only the features assigned to Step 1.
+
+Use clean, reusable components.
+
+Keep the code organized.
+
+Ensure the application runs correctly.
+
+Fix errors introduced during implementation.
+
+Do not sacrifice usability for decorative effects.
+
+---
+
+# 16. FINAL VERIFICATION
+
+After implementation, verify:
+
+- The project was created from scratch.
+- The app launches successfully.
+- The welcome screen works.
+- ENTER BUD-DAY opens the dashboard.
+- The transition is smooth.
+- All five themes exist.
+- Theme switching works.
+- Theme selection persists.
+- The dashboard contains no BUD-DAY logo.
+- The drawer opens and closes.
+- The drawer contains all agreed navigation headings.
+- The personal birthday countdown works.
+- The Next Birthday Spotlight uses actual data.
+- Friend cards display the agreed information.
+- Search and sorting work.
+- Add Friend is accessible.
+- The scratchpad opens and closes.
+- The app works on mobile and desktop.
+- No normal mobile layout produces horizontal scrolling.
+- No essential controls are obscured by decorations.
+- Data persists after reload.
+- No fake data appears in the actual user list.
+- The application builds without errors.
+
+Once complete, provide a concise report explaining:
+
+1. What was implemented.
+2. The project structure.
+3. The components and systems created.
+4. How the five-theme architecture works.
+5. Which features are deferred to later steps.
+6. Any remaining technical issues.
+
+Do not begin Step 2 automatically.
+
+Wait for further instructions.
+
+Remember:
+
+BUD-DAY is a digital scrapbook built to help humans remember humans.
+
+Its appearance should be tactile, warm, elegant, and personal.
+
+Its functionality should be clean, reliable, fast, and effortless.
+
+USER FIRST. ALWAYS.
